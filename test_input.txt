@@ -1,0 +1,10 @@
+# Test Input for Scan Chain Stitcher
+FF FF1 0 0
+FF FF2 10 0
+FF FF3 10 10
+FF FF4 0 10
+FF FF5 5 5
+
+# Constraints
+# FF4 must come before FF2
+CONSTRAINT FF4 FF2
